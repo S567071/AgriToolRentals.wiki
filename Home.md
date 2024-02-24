@@ -71,8 +71,10 @@ Navigation among the screens:
 
  
 Sprint - 03
+
 Login Page: The login page UI,AutoLayouts has been created.
 The outlets and actions for the login page are being completed.
+
 Register Page: The registration page UI has been created. 
 UI AutoLayouts, outlets and actions for the Register page are being completed. functionality has been developed.
 
